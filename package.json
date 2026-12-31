@@ -1,24 +1,24 @@
 {
-  "name": "PromptToInvoice",
-  "version": "1.0.0",
-  "description": "AI-Powered Invoice Generator for US/Europe Market",
+  "name": "frontend",
+  "private": true,
+  "version": "0.0.0",
   "scripts": {
-    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
-    "dev:backend": "cd backend && npm start",
-    "dev:frontend": "cd frontend && npm run dev",
-    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
-    "start": "npm run dev"
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 5173",
+    "lint": "eslint ."
   },
-  "keywords": [
-    "invoice",
-    "ai",
-    "gemini",
-    "jwt",
-    "mongodb"
-  ],
-  "author": "",
-  "license": "MIT",
+  "dependencies": {
+    "lucide-react": "^0.474.0",
+    "next": "^16.0.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
   "devDependencies": {
-    "concurrently": "^8.2.2"
+    "autoprefixer": "^10.4.20",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.3.5",
+    "postcss": "^8.5.1",
+    "tailwindcss": "^3.4.17"
   }
 }
